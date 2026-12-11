@@ -3,8 +3,6 @@
 A mobile app that lets you **try jewellery on your own face through the camera**, in real time – the same idea as Lenskart's "try on specs", but for **earrings, necklaces and maang tikka**, in a soft gold-and-pearl "aesthetic" style.
 One Dart/Flutter codebase builds for **Android and iPhone (iOS)**.
 
-> College project. The jewellery images are procedurally drawn demo sprites and the prices are made up.
-
 ---
 
 ## 1. What the app does
