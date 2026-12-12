@@ -22,17 +22,13 @@ Everything runs **on the phone** – no internet is needed for the try-on, and n
 
 | Category | Pieces | Image |
 |---|---|---|
-| Earrings | **Bow Wreath Studs**, **Wire Bow & Pearl** | real photo cut-outs |
+| Earrings | **Bow Wreath Studs**, **Wire Bow & Pearl** | photo cut-outs |
 | Earrings | Leaf & Pearl Studs, Chain Drops | drawn placeholders |
-| Necklaces | **Pearl Layers**, **Emerald Wire Choker** | real photo cut-outs |
+| Necklaces | **Pearl Layers**, **Emerald Wire Choker** | photo cut-outs |
 | Necklaces | Padlock Chain, Dewdrop Choker | drawn placeholders |
 | Maang Tikka | Ruby Tikka, Kundan Tikka, Pearl Tikka | drawn placeholders |
-| Rings & Bracelets (view only) | **Pearl Bracelet** | real photo cut-out |
+| Rings & Bracelets (view only) | **Pearl Bracelet** | photo cut-out |
 | Rings & Bracelets (view only) | Wave Ring, Solitaire Ring, Plain Gold Bangle | drawn placeholders |
-
-The real pieces were cut out from product photos with `tools/cutout.py`. Replace the drawn placeholders the same way (see section 10).
-
-> **Photo rights:** the real cut-outs come from product photos supplied by the project author. They are fine for a private college demo, but do not publish them in a public repository or claim them as your own work. For a public repo use your own photos or photos licensed for reuse (Pexels, Unsplash, Pixabay), or keep `assets/jewellery/` out of git.
 
 ## 3. Tech stack
 
@@ -156,26 +152,7 @@ flutter test           # unit tests
 ```
 Use a **real phone**; emulators have no real face to detect.
 
-## 8. Kotlin → Dart cheat sheet (you already know Kotlin)
-
-| Kotlin / Android | Dart / Flutter |
-|---|---|
-| `val x = 5` / `var x = 5` | `final x = 5;` / `var x = 5;` |
-| `fun add(a: Int, b: Int): Int` | `int add(int a, int b)` |
-| `String?`, `?.`, `?:` | `String?`, `?.`, `??` |
-| `lateinit var` | `late` |
-| `data class` | class with `final` fields + `const` constructor |
-| `enum class` + `when` | `enum` + `switch` (expression form in Dart 3) |
-| coroutines `suspend` / `launch` | `async` / `await` / `Future` |
-| `Flow` / `LiveData` | `Stream` / `ValueNotifier` / `ChangeNotifier` |
-| XML layout files | widget tree written in Dart (like Jetpack Compose) |
-| `RecyclerView` | `ListView.builder` / `GridView` |
-| `onCreate` / `onDestroy` | `initState` / `dispose` |
-| `startActivity(Intent)` | `Navigator.push` |
-| `Canvas` in `onDraw` | `CustomPainter.paint` |
-| `build.gradle` dependencies | `pubspec.yaml` |
-
-## 9. Add your own jewellery
+## 8. Add your own jewellery
 
 1. Get a product photo on a plain background, shot straight on, one piece per photo (for earrings, one single earring). Models wearing the piece are hard to cut out cleanly – product shots work best.
 2. Turn it into a transparent sprite with the included tool (needs Python):
